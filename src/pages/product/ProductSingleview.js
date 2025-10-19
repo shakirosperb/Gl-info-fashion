@@ -56,7 +56,7 @@ export default function ProductSinglePage() {
     "https://campussutra.com/cdn/shop/files/CSMOVSRT7866_1_0991f619-d346-498a-8006-2ca92f23cc66.jpg?v=1734419880",
   ];
 
-  const sizes = ["6", "8", "10", "9", "10", "12", "14", "16", "18", "20", "22"];
+  const sizes = ["6", "8", "10", "12", "14", "16", "18", "20", "22", "24", "26"];
 
   const [tabValue, setTabValue] = useState(0);
 
